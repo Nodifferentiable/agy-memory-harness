@@ -296,10 +296,26 @@ export function inspectNativeRules(workspacePath?: string | null): NativeRulesIn
   };
 }
 
+function canonicalizeWithAncestors(inputPath: string): string {
+  let cur = path.resolve(inputPath);
+  const tail: string[] = [];
+  while (!fs.existsSync(cur)) {
+    const parent = path.dirname(cur);
+    if (!parent || parent === cur) break;
+    tail.unshift(path.basename(cur));
+    cur = parent;
+  }
+  const base = fs.existsSync(cur) ? canonicalizePath(cur) : cur;
+  return tail.length > 0 ? path.join(base, ...tail) : base;
+}
+
 function assertInsideRoot(rootDir: string, candidate: string): string {
-  const r = path.resolve(rootDir);
-  const t = path.resolve(candidate);
-  const rel = path.relative(r, t);
+  const r = canonicalizeWithAncestors(rootDir);
+  const t = canonicalizeWithAncestors(candidate);
+  const rel =
+    process.platform === "win32"
+      ? path.relative(r.toLowerCase(), t.toLowerCase())
+      : path.relative(r, t);
   if (rel.startsWith("..") || path.isAbsolute(rel)) {
     throw new Error(`Security block: path outside allowed scope (${candidate})`);
   }
@@ -387,15 +403,16 @@ export function deleteNativeRule(input: {
   if (!allowedDir) {
     return { ok: false, message: "缺少工作区路径，无法校验规则归属" };
   }
+  let resolvedTarget: string;
   try {
-    assertInsideRoot(allowedDir, target);
+    resolvedTarget = assertInsideRoot(allowedDir, target);
   } catch {
     return {
       ok: false,
       message: "仅允许删除 .agents/rules/*.md 或 ~/.gemini/config/rules/*.md 下的独立规则文件，根 AGENTS.md 受保护。",
     };
   }
-  fs.rmSync(target, { force: true });
+  fs.rmSync(resolvedTarget, { force: true });
   return { ok: true, message: `已删除规则 ${path.basename(target)}` };
 }
 

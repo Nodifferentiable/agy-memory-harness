@@ -1971,10 +1971,22 @@ function inspectNativeRules(workspacePath) {
     overBudget: totalEstimatedTokens > RULE_AGGREGATE_TOKEN_BUDGET
   };
 }
+function canonicalizeWithAncestors(inputPath) {
+  let cur = path7.resolve(inputPath);
+  const tail = [];
+  while (!fs7.existsSync(cur)) {
+    const parent = path7.dirname(cur);
+    if (!parent || parent === cur) break;
+    tail.unshift(path7.basename(cur));
+    cur = parent;
+  }
+  const base = fs7.existsSync(cur) ? canonicalizePath(cur) : cur;
+  return tail.length > 0 ? path7.join(base, ...tail) : base;
+}
 function assertInsideRoot(rootDir, candidate) {
-  const r = path7.resolve(rootDir);
-  const t = path7.resolve(candidate);
-  const rel = path7.relative(r, t);
+  const r = canonicalizeWithAncestors(rootDir);
+  const t = canonicalizeWithAncestors(candidate);
+  const rel = process.platform === "win32" ? path7.relative(r.toLowerCase(), t.toLowerCase()) : path7.relative(r, t);
   if (rel.startsWith("..") || path7.isAbsolute(rel)) {
     throw new Error(`Security block: path outside allowed scope (${candidate})`);
   }
@@ -2043,15 +2055,16 @@ function deleteNativeRule(input) {
   if (!allowedDir) {
     return { ok: false, message: "\u7F3A\u5C11\u5DE5\u4F5C\u533A\u8DEF\u5F84\uFF0C\u65E0\u6CD5\u6821\u9A8C\u89C4\u5219\u5F52\u5C5E" };
   }
+  let resolvedTarget;
   try {
-    assertInsideRoot(allowedDir, target);
+    resolvedTarget = assertInsideRoot(allowedDir, target);
   } catch {
     return {
       ok: false,
       message: "\u4EC5\u5141\u8BB8\u5220\u9664 .agents/rules/*.md \u6216 ~/.gemini/config/rules/*.md \u4E0B\u7684\u72EC\u7ACB\u89C4\u5219\u6587\u4EF6\uFF0C\u6839 AGENTS.md \u53D7\u4FDD\u62A4\u3002"
     };
   }
-  fs7.rmSync(target, { force: true });
+  fs7.rmSync(resolvedTarget, { force: true });
   return { ok: true, message: `\u5DF2\u5220\u9664\u89C4\u5219 ${path7.basename(target)}` };
 }
 function migrateNativeRuleScope(input) {
