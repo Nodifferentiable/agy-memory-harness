@@ -11,13 +11,15 @@
 **Live Session-Following Companion Workbench for Google Antigravity — 5-Track Memory, Project ⇄ Global Skill Studio, Line-0 Rule Budget & Trajectory Inspector**
 
 [![Antigravity Plugins & Skills Suite](https://img.shields.io/badge/Part%20of-Antigravity%20Plugins%20%26%20Skills%20Suite-818CF8?style=flat-square&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
+[![30s Live Playground](https://img.shields.io/badge/Live_Playground-30s_Interactive_Demo-0052FF?style=flat-square&labelColor=0F172A)](https://antigravity-plugins.github.io/#memory-harness)
 [![Version](https://img.shields.io/github/v/tag/antigravity-plugins/agy-memory-harness?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/antigravity-plugins/agy-memory-harness/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-memory-harness?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/stargazers)
+[![Suite Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&label=Suite%20Stars&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](#quick-start)
 [![Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#architecture--comparison)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#quick-start)
 [![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
+[![Glama MCP Server](https://glama.ai/mcp/servers/antigravity-plugins/agy-memory-harness/badges/score.svg)](https://glama.ai/mcp/servers/antigravity-plugins/agy-memory-harness)
 
 English · [简体中文](README.zh-CN.md) · [5-Tab Workbench](#5-tab-visual-workbench-open_memory_harness) · [Quick Start](#quick-start) · [Architecture](#architecture--comparison) · [MCP & Hooks](#mcp-tool-catalog--lifecycle-hooks) · [CLI & Storage](#cli--storage-reference) · [Suite](#antigravity-plugins--skills-suite)
 
@@ -25,7 +27,7 @@ English · [简体中文](README.zh-CN.md) · [5-Tab Workbench](#5-tab-visual-wo
 
 <br />
 
-> **Part of the [Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — built specifically to complement **Google Antigravity** (Desktop 2.0, IDE, and CLI `agy`) alongside native **Overview (`Ctrl+Alt+O`)**, **Orchestrator**, `/swarm`, and `/learn` without duplicating them.
+> **Part of the [Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — built specifically to complement **Google Antigravity** (Desktop 2.0, IDE, and CLI `agy`) alongside native **Overview (`Ctrl+Alt+O`)**, **Orchestrator**, `/swarm`, and `/learn` without duplicating them. Try the zero-install 30-second interactive workbench at **[antigravity-plugins.github.io/#memory-harness](https://antigravity-plugins.github.io/#memory-harness)** and ⭐ **Star the flagship suite at [antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)**.
 
 **`agy-memory-harness`** (`memory-harness` v0.4.0) bundles a **zero-runtime-dependency Node.js MCP server + 5-tab MCP App UI** (`dist/mcp-server.mjs`, `dist/app.html`) and a **zero-tool-latency lifecycle hook pipeline** (`dist/hook.mjs`). Whenever you switch between active or historical Antigravity conversations, the workbench automatically follows your focused session and workspace—synchronizing **Line-0 active rules & `20,000`-token budget inspection**, **3-lane trajectory timelines with built-in Chinese translation**, **side-by-side Project ⇄ Global skill & rule management**, **zero-git-pollution 5-track memory**, and **4-track cross-session todos (`dtodo`)**.
 
@@ -134,6 +136,8 @@ See [INSTALL_FOR_AGENT.md](INSTALL_FOR_AGENT.md) for the step-by-step agent auto
 
 </details>
 
+> **Glama MCP Directory & Online Inspector:** Browse the live tool schemas, inspect the Tool Definition Quality Score (TDQS), and test tools online via [MCP Inspector](https://glama.ai/mcp/inspector) on the [agy-memory-harness Glama listing](https://glama.ai/mcp/servers/antigravity-plugins/agy-memory-harness).
+
 ### Verify Inside Antigravity
 
 Run `node ~/.gemini/config/plugins/memory-harness/scripts/install.mjs doctor` in your terminal, or ask Antigravity to call `open_memory_harness({})` (or invoke `/memory-harness`) to open the workbench in the Auxiliary Pane.
@@ -229,5 +233,7 @@ Explore the full **[Antigravity Plugins & Skills Suite](https://github.com/antig
 | **[agy-github](https://github.com/antigravity-plugins/agy-github)** | Zero-Plaintext GitHub | OS-keyring `gh` OAuth MCP bridge (46+ tools), sandbox-safe `github_api` & 4-tier `PreToolUse` guardrails |
 
 ## Contributing, Security & License
+
+If `agy-memory-harness` helps keep your long agent sessions structured, please try the 30s live playground at [antigravity-plugins.github.io/#memory-harness](https://antigravity-plugins.github.io/#memory-harness) and ⭐ **Star the flagship suite hub at [antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)**!
 
 - [Contributing Guide](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security Policy](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)

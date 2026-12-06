@@ -1796,6 +1796,14 @@ export class MemoryHarnessServer {
       };
     }
 
+    if (method === "resources/templates/list") {
+      return { jsonrpc: "2.0", id: msgId, result: { resourceTemplates: [] } };
+    }
+
+    if (method === "prompts/list") {
+      return { jsonrpc: "2.0", id: msgId, result: { prompts: [] } };
+    }
+
     if (method === "tools/list") {
       return {
         jsonrpc: "2.0",

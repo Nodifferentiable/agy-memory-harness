@@ -11,13 +11,15 @@
 **Google Antigravity 实时会话跟随增强伴侣 — 五轨零污染记忆、项目 ⇄ 全局技能工坊、第 0 行规则预算仪与轨迹中文透视**
 
 [![Antigravity Plugins & Skills Suite](https://img.shields.io/badge/Part%20of-Antigravity%20Plugins%20%26%20Skills%20Suite-818CF8?style=flat-square&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
+[![30s 在线体验](https://img.shields.io/badge/Live_Playground-30s_Interactive_Demo-0052FF?style=flat-square&labelColor=0F172A)](https://antigravity-plugins.github.io/#memory-harness)
 [![版本](https://img.shields.io/github/v/tag/antigravity-plugins/agy-memory-harness?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/antigravity-plugins/agy-memory-harness/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-memory-harness?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/stargazers)
+[![Suite Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&label=Suite%20Stars&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](#快速开始)
 [![零运行期依赖](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#架构原理与方案对比)
 [![支持平台](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#快速开始)
 [![MIT 协议](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
+[![Glama MCP Server](https://glama.ai/mcp/servers/antigravity-plugins/agy-memory-harness/badges/score.svg)](https://glama.ai/mcp/servers/antigravity-plugins/agy-memory-harness)
 
 [English](README.md) · 简体中文 · [五大标签页工作台](#五大标签页可视化工作台-open_memory_harness) · [快速开始](#快速开始) · [架构对比](#架构原理与方案对比) · [工具与钩子](#mcp-工具清单与生命周期钩子) · [命令行与开发](#命令行与开发指南) · [插件矩阵](#antigravity-plugins--skills-suite)
 
@@ -25,7 +27,7 @@
 
 <br />
 
-> **所属生态：[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — 专为 **Google Antigravity**（Desktop 2.0、IDE 与 CLI `agy`）打造，与原生 **Overview (`Ctrl+Alt+O`)**、**Orchestrator**、`/swarm`、`/learn` 深度互补而不重复造轮子。
+> **所属生态：[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — 专为 **Google Antigravity**（Desktop 2.0、IDE 与 CLI `agy`）打造，与原生 **Overview (`Ctrl+Alt+O`)**、**Orchestrator**、`/swarm`、`/learn` 深度互补而不重复造轮子。欢迎免安装直接进入 [**30 秒交互工作台**](https://antigravity-plugins.github.io/#memory-harness) 体验，并前往总仓 **[antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)** 点亮 ⭐ **Star**。
 
 **`agy-memory-harness`**（`memory-harness` v0.4.0）集成了**零运行时依赖的 Node.js MCP 服务端 + 五标签页 MCP App 可视化工作台**（`dist/mcp-server.mjs`、`dist/app.html`）以及**零工具阻塞的生命周期钩子**（`dist/hook.mjs`）。当你在 Antigravity 中点击运行中会话或左侧栏历史闲置会话时，工作台自动随焦点与项目工作区同步切换——一体化呈现**第 0 行生效规则与 `20,000` Token 预算计量**、**带内置中文翻译的三泳道轨迹透视**、**项目 ⇄ 全局双栏技能与规则工坊**、**零 Git 污染五轨记忆**以及**跨会话四轨待办（`dtodo`）**。
 
@@ -134,6 +136,8 @@ agy plugin enable agy-memory-harness
 
 </details>
 
+> **Glama MCP 目录与在线调试：** 可前往 [agy-memory-harness Glama 主页](https://glama.ai/mcp/servers/antigravity-plugins/agy-memory-harness) 浏览在线工具 Schema 与质量评分（TDQS），并通过 [MCP Inspector](https://glama.ai/mcp/inspector) 在线预览与调试。
+
 ### 在 Antigravity 中验证
 
 终端运行 `node ~/.gemini/config/plugins/memory-harness/scripts/install.mjs doctor`，或在对话中调用 `open_memory_harness({})` / 输入 `/memory-harness`，即可打开右侧辅助面板。
@@ -229,5 +233,7 @@ npm test
 | **[agy-github](https://github.com/antigravity-plugins/agy-github)** | 零明文 GitHub 管理 | 系统凭据库 OAuth 代理官方远程 MCP（46+ 工具）、沙盒证书兼容 `github_api` 与四级 `PreToolUse` 护栏 |
 
 ## 参与贡献、安全与开源协议
+
+如果 `agy-memory-harness` 提升了你的长程开发记忆体验，欢迎免安装体验 [antigravity-plugins.github.io/#memory-harness](https://antigravity-plugins.github.io/#memory-harness) 并前往旗舰总仓 **[antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)** 点亮 ⭐ **Star** 支持整个套件！
 
 - [贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全策略](SECURITY.md) · [更新日志](CHANGELOG.md) · [MIT 许可证](LICENSE)
