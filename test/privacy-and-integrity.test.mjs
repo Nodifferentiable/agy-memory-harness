@@ -131,9 +131,9 @@ test("2. Manifests, MCP config, hooks.json dual-path loader, skills, SVGs, LF sc
   assert.equal(JSON.stringify(pkg.author).includes("@"), false);
   assert.ok(Array.isArray(pkg.contributors) && pkg.contributors.length >= 2);
   assert.equal(JSON.stringify(pkg.contributors).includes("@"), false);
-  assert.match(String(pkg.repository?.url || ""), /Nodifferentiable\/agy-memory-harness/);
-  assert.match(String(pkg.homepage || ""), /Nodifferentiable\/agy-memory-harness/);
-  assert.match(String(pkg.bugs?.url || ""), /Nodifferentiable\/agy-memory-harness/);
+  assert.match(String(pkg.repository?.url || ""), /antigravity-plugins\/agy-memory-harness/);
+  assert.match(String(pkg.homepage || ""), /antigravity-plugins\/agy-memory-harness/);
+  assert.match(String(pkg.bugs?.url || ""), /antigravity-plugins\/agy-memory-harness/);
   assert.ok(Array.isArray(pkg.keywords) && pkg.keywords.length >= 15);
   assert.ok(pkg.bin?.["agy-memory-harness"] && fs.existsSync(path.join(ROOT, pkg.bin["agy-memory-harness"])));
   assert.ok(pkg.bin?.["agy-memory-harness-mcp"] && fs.existsSync(path.join(ROOT, pkg.bin["agy-memory-harness-mcp"])));

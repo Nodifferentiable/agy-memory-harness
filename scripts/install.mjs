@@ -234,7 +234,7 @@ async function main() {
             mcpServers: {
               "memory-harness": {
                 command: "npx",
-                args: ["-y", "github:Nodifferentiable/agy-memory-harness", "mcp"],
+                args: ["-y", "github:antigravity-plugins/agy-memory-harness", "mcp"],
               },
             },
           },

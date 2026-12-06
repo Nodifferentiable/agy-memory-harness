@@ -10,10 +10,10 @@
 
 **Live Session-Following Companion Workbench for Google Antigravity — 5-Track Memory, Project ⇄ Global Skill Studio, Line-0 Rule Budget & Trajectory Inspector**
 
-[![Antigravity Plugins & Skills Suite](https://img.shields.io/badge/Part%20of-Antigravity%20Plugins%20%26%20Skills%20Suite-818CF8?style=flat-square&labelColor=0F172A)](https://github.com/Nodifferentiable/antigravity-plugins)
-[![Version](https://img.shields.io/github/v/tag/Nodifferentiable/agy-memory-harness?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
-[![CI](https://img.shields.io/github/actions/workflow/status/Nodifferentiable/agy-memory-harness/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/Nodifferentiable/agy-memory-harness/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/Nodifferentiable/agy-memory-harness?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/Nodifferentiable/agy-memory-harness/stargazers)
+[![Antigravity Plugins & Skills Suite](https://img.shields.io/badge/Part%20of-Antigravity%20Plugins%20%26%20Skills%20Suite-818CF8?style=flat-square&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
+[![Version](https://img.shields.io/github/v/tag/antigravity-plugins/agy-memory-harness?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/antigravity-plugins/agy-memory-harness/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/actions/workflows/ci.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-memory-harness?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/stargazers)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](#quick-start)
 [![Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#architecture--comparison)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#quick-start)
@@ -25,7 +25,7 @@ English · [简体中文](README.zh-CN.md) · [5-Tab Workbench](#5-tab-visual-wo
 
 <br />
 
-> **Part of the [Antigravity Plugins & Skills Suite](https://github.com/Nodifferentiable/antigravity-plugins)** — built specifically to complement **Google Antigravity** (Desktop 2.0, IDE, and CLI `agy`) alongside native **Overview (`Ctrl+Alt+O`)**, **Orchestrator**, `/swarm`, and `/learn` without duplicating them.
+> **Part of the [Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — built specifically to complement **Google Antigravity** (Desktop 2.0, IDE, and CLI `agy`) alongside native **Overview (`Ctrl+Alt+O`)**, **Orchestrator**, `/swarm`, and `/learn` without duplicating them.
 
 **`agy-memory-harness`** (`memory-harness` v0.4.0) bundles a **zero-runtime-dependency Node.js MCP server + 5-tab MCP App UI** (`dist/mcp-server.mjs`, `dist/app.html`) and a **zero-tool-latency lifecycle hook pipeline** (`dist/hook.mjs`). Whenever you switch between active or historical Antigravity conversations, the workbench automatically follows your focused session and workspace—synchronizing **Line-0 active rules & `20,000`-token budget inspection**, **3-lane trajectory timelines with built-in Chinese translation**, **side-by-side Project ⇄ Global skill & rule management**, **zero-git-pollution 5-track memory**, and **4-track cross-session todos (`dtodo`)**.
 
@@ -81,13 +81,13 @@ Open the interactive MCP App anytime in Antigravity's **Auxiliary Pane (`aux_pan
 ### Windows (PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/antigravity-plugins/agy-memory-harness/main/install.ps1 | iex
 ```
 
 ### macOS / Linux
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/agy-memory-harness/main/install.sh | sh
 ```
 
 <details>
@@ -96,7 +96,7 @@ curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness
 #### Local clone (cross-platform)
 
 ```bash
-git clone https://github.com/Nodifferentiable/agy-memory-harness.git
+git clone https://github.com/antigravity-plugins/agy-memory-harness.git
 cd agy-memory-harness
 node scripts/install.mjs install
 ```
@@ -218,15 +218,15 @@ See [rules/AGENTS.md](rules/AGENTS.md) for always-on memory routing discipline a
 
 ## Antigravity Plugins & Skills Suite
 
-Explore the full **[Antigravity Plugins & Skills Suite](https://github.com/Nodifferentiable/antigravity-plugins)** — modular, zero-core-patch enhancements built for Google Antigravity:
+Explore the full **[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — modular, zero-core-patch enhancements built for Google Antigravity:
 
 | Plugin | Focus | Highlights |
 | :--- | :--- | :--- |
-| **[antigravity-plugins](https://github.com/Nodifferentiable/antigravity-plugins)** | Suite Hub & Matrix | Curated catalog, shared architecture conventions, and cross-plugin workflows |
-| **[agy-memory-harness](https://github.com/Nodifferentiable/agy-memory-harness)** | Memory, Skills & Trace | 5-tab MCP App, session following, Line-0 `20k` rule meter, Project ⇄ Global skills, 5-track memory & `dtodo` |
-| **[agy-context-monitor](https://github.com/Nodifferentiable/agy-context-monitor)** | Token & Cache Telemetry | Context window occupancy, cache hit rate, equivalent quota meter, `tok/s` & floating topbar capsule |
-| **[agy-cua-desktop](https://github.com/Nodifferentiable/agy-cua-desktop)** | Background Computer Use | `<150 ms` COM introspection, 2-tier Cua Driver MCP bridge, logged-in `browser_*` & `Turbo` guardrails |
-| **[agy-github](https://github.com/Nodifferentiable/agy-github)** | Zero-Plaintext GitHub | OS-keyring `gh` OAuth MCP bridge (46+ tools), sandbox-safe `github_api` & 4-tier `PreToolUse` guardrails |
+| **[antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)** | Suite Hub & Matrix | Curated catalog, shared architecture conventions, and cross-plugin workflows |
+| **[agy-memory-harness](https://github.com/antigravity-plugins/agy-memory-harness)** | Memory, Skills & Trace | 5-tab MCP App, session following, Line-0 `20k` rule meter, Project ⇄ Global skills, 5-track memory & `dtodo` |
+| **[agy-context-monitor](https://github.com/antigravity-plugins/agy-context-monitor)** | Token & Cache Telemetry | Context window occupancy, cache hit rate, equivalent quota meter, `tok/s` & floating topbar capsule |
+| **[agy-cua-desktop](https://github.com/antigravity-plugins/agy-cua-desktop)** | Background Computer Use | `<150 ms` COM introspection, 2-tier Cua Driver MCP bridge, logged-in `browser_*` & `Turbo` guardrails |
+| **[agy-github](https://github.com/antigravity-plugins/agy-github)** | Zero-Plaintext GitHub | OS-keyring `gh` OAuth MCP bridge (46+ tools), sandbox-safe `github_api` & 4-tier `PreToolUse` guardrails |
 
 ## Contributing, Security & License
 

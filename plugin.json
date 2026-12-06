@@ -14,10 +14,10 @@
     "name": "Nodifferentiable",
     "url": "https://github.com/Nodifferentiable"
   },
-  "homepage": "https://github.com/Nodifferentiable/agy-memory-harness#readme",
+  "homepage": "https://github.com/antigravity-plugins/agy-memory-harness#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Nodifferentiable/agy-memory-harness.git"
+    "url": "https://github.com/antigravity-plugins/agy-memory-harness.git"
   },
   "license": "MIT",
   "keywords": [

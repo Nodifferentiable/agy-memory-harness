@@ -34,4 +34,4 @@ Please **do not** open a public GitHub issue for suspected security vulnerabilit
 
 Report vulnerabilities privately via **GitHub Security Advisories**:
 
-- https://github.com/Nodifferentiable/agy-memory-harness/security/advisories/new
+- https://github.com/antigravity-plugins/agy-memory-harness/security/advisories/new

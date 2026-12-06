@@ -10,9 +10,9 @@ set -eu
 #   ./install.sh doctor
 #   ./install.sh uninstall
 # Remote usage:
-#   curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/agy-memory-harness/main/install.sh | sh
 
-DEFAULT_REPO="https://github.com/Nodifferentiable/agy-memory-harness.git"
+DEFAULT_REPO="https://github.com/antigravity-plugins/agy-memory-harness.git"
 
 if ! command -v node >/dev/null 2>&1; then
   echo "Error: Node.js >= 20 is required. Install Node.js first: https://nodejs.org/" >&2

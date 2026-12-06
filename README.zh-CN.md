@@ -10,10 +10,10 @@
 
 **Google Antigravity 实时会话跟随增强伴侣 — 五轨零污染记忆、项目 ⇄ 全局技能工坊、第 0 行规则预算仪与轨迹中文透视**
 
-[![Antigravity Plugins & Skills Suite](https://img.shields.io/badge/Part%20of-Antigravity%20Plugins%20%26%20Skills%20Suite-818CF8?style=flat-square&labelColor=0F172A)](https://github.com/Nodifferentiable/antigravity-plugins)
-[![版本](https://img.shields.io/github/v/tag/Nodifferentiable/agy-memory-harness?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
-[![CI](https://img.shields.io/github/actions/workflow/status/Nodifferentiable/agy-memory-harness/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/Nodifferentiable/agy-memory-harness/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/Nodifferentiable/agy-memory-harness?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/Nodifferentiable/agy-memory-harness/stargazers)
+[![Antigravity Plugins & Skills Suite](https://img.shields.io/badge/Part%20of-Antigravity%20Plugins%20%26%20Skills%20Suite-818CF8?style=flat-square&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
+[![版本](https://img.shields.io/github/v/tag/antigravity-plugins/agy-memory-harness?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/antigravity-plugins/agy-memory-harness/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/actions/workflows/ci.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-memory-harness?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/agy-memory-harness/stargazers)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](#快速开始)
 [![零运行期依赖](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#架构原理与方案对比)
 [![支持平台](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#快速开始)
@@ -25,7 +25,7 @@
 
 <br />
 
-> **所属生态：[Antigravity Plugins & Skills Suite](https://github.com/Nodifferentiable/antigravity-plugins)** — 专为 **Google Antigravity**（Desktop 2.0、IDE 与 CLI `agy`）打造，与原生 **Overview (`Ctrl+Alt+O`)**、**Orchestrator**、`/swarm`、`/learn` 深度互补而不重复造轮子。
+> **所属生态：[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — 专为 **Google Antigravity**（Desktop 2.0、IDE 与 CLI `agy`）打造，与原生 **Overview (`Ctrl+Alt+O`)**、**Orchestrator**、`/swarm`、`/learn` 深度互补而不重复造轮子。
 
 **`agy-memory-harness`**（`memory-harness` v0.4.0）集成了**零运行时依赖的 Node.js MCP 服务端 + 五标签页 MCP App 可视化工作台**（`dist/mcp-server.mjs`、`dist/app.html`）以及**零工具阻塞的生命周期钩子**（`dist/hook.mjs`）。当你在 Antigravity 中点击运行中会话或左侧栏历史闲置会话时，工作台自动随焦点与项目工作区同步切换——一体化呈现**第 0 行生效规则与 `20,000` Token 预算计量**、**带内置中文翻译的三泳道轨迹透视**、**项目 ⇄ 全局双栏技能与规则工坊**、**零 Git 污染五轨记忆**以及**跨会话四轨待办（`dtodo`）**。
 
@@ -81,13 +81,13 @@
 ### Windows（PowerShell）
 
 ```powershell
-irm https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/antigravity-plugins/agy-memory-harness/main/install.ps1 | iex
 ```
 
 ### macOS / Linux
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/agy-memory-harness/main/install.sh | sh
 ```
 
 <details>
@@ -96,7 +96,7 @@ curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-memory-harness
 #### 本地克隆安装（全平台通用）
 
 ```bash
-git clone https://github.com/Nodifferentiable/agy-memory-harness.git
+git clone https://github.com/antigravity-plugins/agy-memory-harness.git
 cd agy-memory-harness
 node scripts/install.mjs install
 ```
@@ -218,15 +218,15 @@ npm test
 
 ## Antigravity Plugins & Skills Suite
 
-欢迎探索 **[Antigravity Plugins & Skills Suite](https://github.com/Nodifferentiable/antigravity-plugins)** 全家桶 — 面向 Google Antigravity 的零核心修改原生增强套件：
+欢迎探索 **[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** 全家桶 — 面向 Google Antigravity 的零核心修改原生增强套件：
 
 | 插件 | 核心定位 | 关键能力 |
 | :--- | :--- | :--- |
-| **[antigravity-plugins](https://github.com/Nodifferentiable/antigravity-plugins)** | 套件总仓与索引 | 全矩阵插件导航、统一工程规范与跨插件协同实践 |
-| **[agy-memory-harness](https://github.com/Nodifferentiable/agy-memory-harness)** | 记忆、技能与轨迹工作台 | 5 标签页 MCP App、实时会话跟随、第 0 行 `20k` 规则预算、项目 ⇄ 全局技能、五轨记忆与 `dtodo` |
-| **[agy-context-monitor](https://github.com/Nodifferentiable/agy-context-monitor)** | 上下文与缓存遥测 | 上下文窗口占比、缓存命中率、等效额度消耗、`tok/s` 速率与顶栏悬浮胶囊 |
-| **[agy-cua-desktop](https://github.com/Nodifferentiable/agy-cua-desktop)** | 后台优先桌面自动化 | `<150 ms` COM 快速内省、精简两层 Cua Driver MCP、已登录 `browser_*` 与 `Turbo` 安全护栏 |
-| **[agy-github](https://github.com/Nodifferentiable/agy-github)** | 零明文 GitHub 管理 | 系统凭据库 OAuth 代理官方远程 MCP（46+ 工具）、沙盒证书兼容 `github_api` 与四级 `PreToolUse` 护栏 |
+| **[antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)** | 套件总仓与索引 | 全矩阵插件导航、统一工程规范与跨插件协同实践 |
+| **[agy-memory-harness](https://github.com/antigravity-plugins/agy-memory-harness)** | 记忆、技能与轨迹工作台 | 5 标签页 MCP App、实时会话跟随、第 0 行 `20k` 规则预算、项目 ⇄ 全局技能、五轨记忆与 `dtodo` |
+| **[agy-context-monitor](https://github.com/antigravity-plugins/agy-context-monitor)** | 上下文与缓存遥测 | 上下文窗口占比、缓存命中率、等效额度消耗、`tok/s` 速率与顶栏悬浮胶囊 |
+| **[agy-cua-desktop](https://github.com/antigravity-plugins/agy-cua-desktop)** | 后台优先桌面自动化 | `<150 ms` COM 快速内省、精简两层 Cua Driver MCP、已登录 `browser_*` 与 `Turbo` 安全护栏 |
+| **[agy-github](https://github.com/antigravity-plugins/agy-github)** | 零明文 GitHub 管理 | 系统凭据库 OAuth 代理官方远程 MCP（46+ 工具）、沙盒证书兼容 `github_api` 与四级 `PreToolUse` 护栏 |
 
 ## 参与贡献、安全与开源协议
 

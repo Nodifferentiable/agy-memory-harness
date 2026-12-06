@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security Vulnerability (Private Reporting)
-    url: https://github.com/Nodifferentiable/agy-memory-harness/security/advisories/new
+    url: https://github.com/antigravity-plugins/agy-memory-harness/security/advisories/new
     about: Please report suspected security vulnerabilities privately instead of opening a public issue.
   - name: Questions & Ideas (GitHub Discussions)
-    url: https://github.com/Nodifferentiable/agy-memory-harness/discussions
+    url: https://github.com/antigravity-plugins/agy-memory-harness/discussions
     about: Ask usage questions or discuss workflow ideas with maintainers and the community.
