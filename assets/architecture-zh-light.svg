@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" fill="none">
+  <rect width="960" height="440" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="480" y="34" text-anchor="middle" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="17" font-weight="700">agy-memory-harness v0.4.0 — 实时会话跟随、五轨隔离记忆与轨迹透视架构</text>
+
+  <!-- Column 1 -->
+  <rect x="24" y="56" width="272" height="360" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+  <text x="160" y="84" text-anchor="middle" fill="#0369A1" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="14" font-weight="700">1. 信号捕获与零阻塞钩子</text>
+  <text x="160" y="103" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">移除工具前后钩子 · 零额外调用延迟</text>
+
+  <rect x="40" y="122" width="240" height="84" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5" />
+  <text x="160" y="144" text-anchor="middle" fill="#1E3A8A" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">实时会话 &amp; 工作区跟随</text>
+  <text x="160" y="163" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">宿主窗口标题 + active_session.json</text>
+  <text x="160" y="180" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">visibilitychange + 顶栏一键固定会话</text>
+  <text x="160" y="196" text-anchor="middle" fill="#1D4ED8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">运行中与历史闲置会话切即同步</text>
+
+  <rect x="40" y="218" width="240" height="90" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5" />
+  <text x="160" y="240" text-anchor="middle" fill="#065F46" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">四段式生命周期钩子</text>
+  <text x="160" y="259" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">SessionStart: 注入快照 + 最近进展</text>
+  <text x="160" y="276" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">PreInvocation: 无变更输出 {} 保缓存</text>
+  <text x="160" y="294" text-anchor="middle" fill="#047857" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">Stop: 0 Token 自动记录项目与日流水</text>
+
+  <rect x="40" y="320" width="240" height="80" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="160" y="342" text-anchor="middle" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">原生日志 &amp; 规则预算仪</text>
+  <text x="160" y="361" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">直读 transcript.jsonl 与完整版日志</text>
+  <text x="160" y="378" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">AGENTS.md 与 24 KB / 20k Token 计量</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M296 236H320" stroke="#0284C7" stroke-width="2.5" />
+  <polygon points="320,230 332,236 320,242" fill="#0284C7" />
+
+  <!-- Column 2 -->
+  <rect x="332" y="56" width="296" height="360" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" />
+  <text x="480" y="84" text-anchor="middle" fill="#5B21B6" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="14" font-weight="700">2. 五轨隔离存储与进化隔离区</text>
+  <text x="480" y="103" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">集中存于 ${PLUGIN_DATA} · 零 Git 污染</text>
+
+  <rect x="348" y="122" width="264" height="84" rx="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5" />
+  <text x="480" y="144" text-anchor="middle" fill="#4C1D95" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">常驻知识轨道（开局固定注入）</text>
+  <text x="480" y="163" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">USER.md (个人偏好) · MEMORY.md (全局)</text>
+  <text x="480" y="180" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">KEY.md (项目隔离 + Git 分支标签过滤)</text>
+  <text x="480" y="196" text-anchor="middle" fill="#6D28D9" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">Drift Guard 覆写前自动备份防误覆盖</text>
+
+  <rect x="348" y="218" width="264" height="90" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5" />
+  <text x="480" y="240" text-anchor="middle" fill="#92400E" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">无感工作流水 &amp; 四轨跨会话待办</text>
+  <text x="480" y="259" text-anchor="middle" fill="#78350F" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">PROJECT_LOG.md（开局带出近期 3 条）</text>
+  <text x="480" y="276" text-anchor="middle" fill="#78350F" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">daily/YYYY-MM-DD.md 跨项目按日记录</text>
+  <text x="480" y="294" text-anchor="middle" fill="#B45309" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">dtodo: project · work · life · daily</text>
+
+  <rect x="348" y="320" width="264" height="80" rx="10" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.5" />
+  <text x="480" y="342" text-anchor="middle" fill="#075985" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">隔离审校 &amp; 原生 Rules 双向桥</text>
+  <text x="480" y="361" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">propose -&gt; Bigram-Jaccard 去重 -&gt; 审批</text>
+  <text x="480" y="378" text-anchor="middle" fill="#0369A1" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">一键导出 KEY.md &lt;-&gt; .agents/rules/*.md</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M628 236H652" stroke="#7C3AED" stroke-width="2.5" />
+  <polygon points="652,230 664,236 652,242" fill="#7C3AED" />
+
+  <!-- Column 3 -->
+  <rect x="664" y="56" width="272" height="360" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2" />
+  <text x="800" y="84" text-anchor="middle" fill="#0F766E" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="14" font-weight="700">3. 五大标签页可视化工作台</text>
+  <text x="800" y="103" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">右侧辅助栏 · 左侧全屏 · 4 个 MCP 工具</text>
+
+  <rect x="680" y="122" width="240" height="84" rx="10" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5" />
+  <text x="800" y="144" text-anchor="middle" fill="#115E59" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">轨迹透视 &amp; 第 0 行快照</text>
+  <text x="800" y="163" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">In / Model / Tool 三泳道与缓存率</text>
+  <text x="800" y="180" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">子代理联动跳转 · 书签 · 完整步骤弹窗</text>
+  <text x="800" y="196" text-anchor="middle" fill="#0F766E" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">内置 Thinking 与规则上下文中文翻译</text>
+
+  <rect x="680" y="218" width="240" height="90" rx="10" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.5" />
+  <text x="800" y="240" text-anchor="middle" fill="#3730A3" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">项目 &lt;-&gt; 全局技能工坊</text>
+  <text x="800" y="259" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">.agents/skills &lt;-&gt; ~/.gemini/config/skills</text>
+  <text x="800" y="276" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">可视化向导 · 多文件编辑 · 启停开关</text>
+  <text x="800" y="294" text-anchor="middle" fill="#4338CA" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">项目与全局互迁 · 一键 Fork 插件技能</text>
+
+  <rect x="680" y="320" width="240" height="80" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5" />
+  <text x="800" y="342" text-anchor="middle" fill="#9A3412" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12" font-weight="700">记忆审批、看板与便携备份</text>
+  <text x="800" y="361" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10.5">进化审批队 · 四象限跨会话待办</text>
+  <text x="800" y="378" text-anchor="middle" fill="#C2410C" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">JSON/MD 导入导出 · 可选孤儿分支同步</text>
+</svg>

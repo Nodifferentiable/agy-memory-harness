@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" fill="none">
+  <rect width="960" height="440" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="480" y="34" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">agy-memory-harness v0.4.0 — Session-Following Memory, Rules &amp; Trace Architecture</text>
+
+  <!-- Column 1: Live Signals & Lifecycle Hooks -->
+  <rect x="24" y="56" width="272" height="360" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+  <text x="160" y="84" text-anchor="middle" fill="#0369A1" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">1. Signals &amp; Zero-Block Hooks</text>
+  <text x="160" y="103" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11">Zero PreToolUse / PostToolUse Latency</text>
+
+  <rect x="40" y="122" width="240" height="84" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5" />
+  <text x="160" y="144" text-anchor="middle" fill="#1E3A8A" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Live Session &amp; Repo Follower</text>
+  <text x="160" y="163" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">Window caption + active_session.json</text>
+  <text x="160" y="180" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">visibilitychange + Topbar Pin toggle</text>
+  <text x="160" y="196" text-anchor="middle" fill="#1D4ED8" font-family="Inter, system-ui, sans-serif" font-size="10">Tracks running &amp; idle historical chats</text>
+
+  <rect x="40" y="218" width="240" height="90" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5" />
+  <text x="160" y="240" text-anchor="middle" fill="#065F46" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">4-Event Lifecycle Pipeline</text>
+  <text x="160" y="259" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">SessionStart: Snapshot + Top Logs</text>
+  <text x="160" y="276" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">PreInvocation: {} on 0-delta cache hit</text>
+  <text x="160" y="294" text-anchor="middle" fill="#047857" font-family="Inter, system-ui, sans-serif" font-size="10">Stop: 0-token auto turn journal</text>
+
+  <rect x="40" y="320" width="240" height="80" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="160" y="342" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Transcript &amp; Rule Meter</text>
+  <text x="160" y="361" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">transcript.jsonl &amp; transcript_full.jsonl</text>
+  <text x="160" y="378" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">AGENTS.md + 24 KB / 20k-tok budget</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M296 236H320" stroke="#0284C7" stroke-width="2.5" />
+  <polygon points="320,230 332,236 320,242" fill="#0284C7" />
+
+  <!-- Column 2: 5-Track Storage & Quarantine -->
+  <rect x="332" y="56" width="296" height="360" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" />
+  <text x="480" y="84" text-anchor="middle" fill="#5B21B6" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">2. 5-Track Storage &amp; Quarantine</text>
+  <text x="480" y="103" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11">Isolated in ${PLUGIN_DATA} · Zero Git Noise</text>
+
+  <rect x="348" y="122" width="264" height="84" rx="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5" />
+  <text x="480" y="144" text-anchor="middle" fill="#4C1D95" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Pinned Knowledge Tracks</text>
+  <text x="480" y="163" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">USER.md (Profile) · MEMORY.md (Global)</text>
+  <text x="480" y="180" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">KEY.md (Project + Git Branch Filtered)</text>
+  <text x="480" y="196" text-anchor="middle" fill="#6D28D9" font-family="Inter, system-ui, sans-serif" font-size="10">Drift Guard auto-backups before rewrites</text>
+
+  <rect x="348" y="218" width="264" height="90" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5" />
+  <text x="480" y="240" text-anchor="middle" fill="#92400E" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Auto Work Logs &amp; 4-Track Todos</text>
+  <text x="480" y="259" text-anchor="middle" fill="#78350F" font-family="Inter, system-ui, sans-serif" font-size="10.5">PROJECT_LOG.md (recent 3 at start)</text>
+  <text x="480" y="276" text-anchor="middle" fill="#78350F" font-family="Inter, system-ui, sans-serif" font-size="10.5">daily/YYYY-MM-DD.md cross-repo log</text>
+  <text x="480" y="294" text-anchor="middle" fill="#B45309" font-family="Inter, system-ui, sans-serif" font-size="10">dtodo: project · work · life · daily</text>
+
+  <rect x="348" y="320" width="264" height="80" rx="10" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.5" />
+  <text x="480" y="342" text-anchor="middle" fill="#075985" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Quarantine &amp; Native Rule Bridge</text>
+  <text x="480" y="361" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">propose -&gt; Bigram-Jaccard dedup -&gt; UI</text>
+  <text x="480" y="378" text-anchor="middle" fill="#0369A1" font-family="Inter, system-ui, sans-serif" font-size="10">Export KEY.md &lt;-&gt; .agents/rules/*.md</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M628 236H652" stroke="#7C3AED" stroke-width="2.5" />
+  <polygon points="652,230 664,236 652,242" fill="#7C3AED" />
+
+  <!-- Column 3: 5-Tab Visual MCP App Workbench -->
+  <rect x="664" y="56" width="272" height="360" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2" />
+  <text x="800" y="84" text-anchor="middle" fill="#0F766E" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">3. 5-Tab Visual Workbench</text>
+  <text x="800" y="103" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11">Aux Pane · Full-Page · 4 Core MCP Tools</text>
+
+  <rect x="680" y="122" width="240" height="84" rx="10" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5" />
+  <text x="800" y="144" text-anchor="middle" fill="#115E59" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Trace &amp; Line-0 Inspector</text>
+  <text x="800" y="163" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">In / Model / Tool 3-lane swimlanes</text>
+  <text x="800" y="180" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">Subagent jump · Bookmarks · Full step</text>
+  <text x="800" y="196" text-anchor="middle" fill="#0F766E" font-family="Inter, system-ui, sans-serif" font-size="10">Built-in CN Thinking &amp; Rule translator</text>
+
+  <rect x="680" y="218" width="240" height="90" rx="10" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.5" />
+  <text x="800" y="240" text-anchor="middle" fill="#3730A3" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Project &lt;-&gt; Global Skill Studio</text>
+  <text x="800" y="259" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">.agents/skills &lt;-&gt; ~/.gemini/config/skills</text>
+  <text x="800" y="276" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">Wizard · Multi-file edit · Enable/Disable</text>
+  <text x="800" y="294" text-anchor="middle" fill="#4338CA" font-family="Inter, system-ui, sans-serif" font-size="10">Promote · Demote · Fork plugin skills</text>
+
+  <rect x="680" y="320" width="240" height="80" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5" />
+  <text x="800" y="342" text-anchor="middle" fill="#9A3412" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Memory, Kanban &amp; Backup</text>
+  <text x="800" y="361" text-anchor="middle" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="10.5">Approval queue · 4-quadrant Todos</text>
+  <text x="800" y="378" text-anchor="middle" fill="#C2410C" font-family="Inter, system-ui, sans-serif" font-size="10">JSON/MD transfer · Optional Git sync</text>
+</svg>

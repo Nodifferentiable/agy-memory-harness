@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in agy-memory-harness
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please include `doctor --no-ls` output if possible.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: How can maintainers reproduce this behavior?
+      placeholder: |
+        1. Open Antigravity on workspace ...
+        2. Run open_memory_harness({}) or invoke memory / skill_manage / dtodo ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: node_version
+    attributes:
+      label: Node.js & Antigravity Version
+      placeholder: "e.g., Node v22.x / Antigravity Desktop 2.0"
+  - type: textarea
+    id: doctor_output
+    attributes:
+      label: Doctor Output (Optional, redact sensitive paths)
+      description: Output of `node ~/.gemini/config/plugins/memory-harness/scripts/install.mjs doctor`
+      render: json

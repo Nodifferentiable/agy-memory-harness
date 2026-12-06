@@ -1,0 +1,92 @@
+{
+  "name": "agy-memory-harness",
+  "version": "0.4.0",
+  "description": "Antigravity-native companion workbench for visual Project <-> Global skill & rule management, live session-following trajectory inspection with Chinese translation, zero-pollution auto project logs, and cross-session todos.",
+  "type": "module",
+  "author": {
+    "name": "Nodifferentiable",
+    "url": "https://github.com/Nodifferentiable"
+  },
+  "contributors": [
+    {
+      "name": "Nodifferentiable",
+      "url": "https://github.com/Nodifferentiable"
+    },
+    {
+      "name": "huxin-li",
+      "url": "https://github.com/huxin-li"
+    }
+  ],
+  "homepage": "https://github.com/Nodifferentiable/agy-memory-harness#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nodifferentiable/agy-memory-harness.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nodifferentiable/agy-memory-harness/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "agy-memory-harness": "./scripts/install.mjs",
+    "agy-memory-harness-mcp": "./dist/mcp-server.mjs"
+  },
+  "files": [
+    "plugin.json",
+    "mcp_config.json",
+    "hooks.json",
+    "rules/AGENTS.md",
+    "skills/",
+    "assets/*.svg",
+    "dist/",
+    "scripts/install.mjs",
+    "install.ps1",
+    "install.sh",
+    "INSTALL_FOR_AGENT.md",
+    "README.md",
+    "README.zh-CN.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && npm run build && node scripts/test.mjs && node --test ./test/privacy-and-integrity.test.mjs",
+    "test:privacy": "node --test ./test/privacy-and-integrity.test.mjs",
+    "validate": "agy plugin validate --strict .",
+    "install:plugin": "node scripts/install.mjs install",
+    "update:plugin": "node scripts/install.mjs update",
+    "uninstall:plugin": "node scripts/install.mjs uninstall",
+    "doctor": "node scripts/install.mjs doctor"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "antigravity-plugin",
+    "agy",
+    "mcp",
+    "mcp-server",
+    "mcp-app",
+    "model-context-protocol",
+    "memory",
+    "session-memory",
+    "skills",
+    "rules",
+    "trajectory",
+    "observability",
+    "translation",
+    "todos",
+    "hooks",
+    "developer-tools"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}
